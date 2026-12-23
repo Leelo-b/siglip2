@@ -1,0 +1,13 @@
+# 大型数据与模型权重不入库（GitHub 单文件上限 100 MB），获取方式见 README.md
+data/
+weights/
+*.zip
+*.safetensors
+
+# 运行产物与本地环境
+work/
+hf/
+envs/
+__pycache__/
+*.pyc
+.env
